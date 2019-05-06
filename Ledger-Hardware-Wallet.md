@@ -17,3 +17,8 @@ Install the Verge app on your Ledger device to manage XVG with Ledger Live. The 
 2. Your device will display Processing... 
 3. The app installation is confirmed.
 
+
+## Send crypto assets
+
+
+
