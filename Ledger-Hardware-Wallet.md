@@ -20,5 +20,7 @@ Install the Verge app on your Ledger device to manage XVG with Ledger Live. The 
 
 ## Send crypto assets
 
+You can send crypto assets from your accounts in the Ledger Live application to a recipient address. Use your Ledger device to verify and approve the transaction.
+
 
 
